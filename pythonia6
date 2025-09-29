@@ -1,0 +1,23 @@
+
+login_correto = 'admin'
+senha_correta = '12345'
+
+
+tentativas_maximas = 3
+
+
+for i in range(tentativas_maximas):
+  
+    usuario = input('Digite o nome de usuário: ')
+    senha = input('Digite a senha: ')
+
+    if usuario == login_correto and senha == senha_correta:
+        print('Senha correta,Bem-vindo!')
+        break
+    else:
+        tentativas_restantes = tentativas_maximas - (i + 1)
+        if tentativas_restantes > 0:
+            print(f'login ou senha incorretas . Você tem {tentativas_restantes} tentativas restantes.')
+        else:
+            for _ in range(3):
+                print('Acesso bloqueado.')
